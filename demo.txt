@@ -1,1 +1,2 @@
 This fetch file 
+used a pull command
